@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.smvseva.twa",
+    "sha256_cert_fingerprints": ["67:69:AA:D0:61:46:E0:3E:9E:11:20:88:6E:7F:AE:69:95:D7:0F:8A:AE:15:71:E9:DE:A3:46:F7:50:FD:4B:CB"]
+  }
+}]
